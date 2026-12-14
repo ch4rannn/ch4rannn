@@ -10,19 +10,33 @@
 <style>
 @keyframes setSun{50%{transform:translateY(24px)}}
 @keyframes blink{50%{opacity:.14;transform:scale(.52)}}
-@keyframes ripple{0%,100%{transform:translateX(-14px)}50%{transform:translateX(14px);opacity:.09}}
+@keyframes ripple{0%,100%{transform:translateX(-18px)}50%{transform:translateX(18px);opacity:.09}}
 @keyframes drift{50%{transform:translateX(42px)}}
 @keyframes streak{0%{opacity:0}3%{opacity:1}16%,100%{opacity:0;transform:translate(-300px,118px)}}
 @keyframes smoke{0%{opacity:0;transform:translate(0,0) scale(.5)}22%{opacity:.46}100%{opacity:0;transform:translate(30px,-60px) scale(2.4)}}
 @keyframes glow{50%{opacity:.56}}
-.shooting,.smoke{opacity:0}
+
+@keyframes fly{
+  0%{transform:translate(630px,98px);opacity:0}
+  12%{opacity:1}
+  30%{transform:translate(795px,87px)}
+  49%{transform:translate(900px,116px)}
+  70%{transform:translate(1015px,61px)}
+  85%{opacity:1}
+  100%{transform:translate(1180px,27px);opacity:0}
+}
+@keyframes flap{0%,40%,100%{transform:scaleY(1)}16%{transform:scaleY(-.55)}65%{transform:scaleY(.65)}}
+.shooting,.smoke,.flock{opacity:0}
 @media (prefers-reduced-motion:no-preference){
-.sunset{animation:setSun 19s ease-in-out infinite}
+.flock{animation:fly 15s linear -6.8s infinite}
+.wings{animation:flap 1.65s ease-in-out infinite}
+.shooting.second{animation-delay:-4.2s}
+.sunset{animation:setSun 16s ease-in-out infinite}
 .star,.smoke{transform-box:fill-box;transform-origin:center}
 .star{animation:blink 3.4s ease-in-out infinite}
 .haze{animation:drift 13s ease-in-out infinite}
-.wave{animation:ripple 3.8s ease-in-out infinite}
-.w1{animation-duration:2.6s}.w2{animation-duration:5s}
+.wave{animation:ripple 3.2s ease-in-out infinite}
+.w1{animation-duration:2.2s}.w2{animation-duration:4.2s}
 .lamp{animation:glow 2.7s ease-in-out infinite}
 .shooting{animation:streak 8s linear infinite}
 .smoke{animation:smoke 4s ease-out infinite}
@@ -129,6 +143,14 @@
 <rect x="1092" y="210" width="103" height="2" fill="#ffc290" opacity="0.25" class="haze" style="animation-delay:-1.39s"/>
 <rect x="707" y="196" width="61" height="3" fill="#ffc290" opacity="0.40" class="haze" style="animation-delay:-2.77s"/>
 <rect x="717" y="191" width="99" height="1" fill="#ffc290" opacity="0.30" class="haze" style="animation-delay:-4.14s"/>
+<g transform="translate(509 6) scale(.65)"><g class="shooting second"><path fill="url(#tail)" d="M978 9l122 -46L980 13Z"/><circle cx="980" cy="11" r="2.6" fill="#fffad6"/></g></g>
+<g class="flock" fill="#211e40">
+  <g transform="translate(0 0) scale(1)"><path class="wings" style="animation-delay:-0s" d="M-12 -6Q-4 -6 0 -1Q5 -7 12 -6Q4 -4 0 2Q-5 -4 -12 -6Z"/></g>
+  <g transform="translate(-24 -13) scale(0.82)"><path class="wings" style="animation-delay:-0.81s" d="M-12 -6Q-4 -6 0 -1Q5 -7 12 -6Q4 -4 0 2Q-5 -4 -12 -6Z"/></g>
+  <g transform="translate(-29 8) scale(0.75)"><path class="wings" style="animation-delay:-0.35s" d="M-12 -6Q-4 -6 0 -1Q5 -7 12 -6Q4 -4 0 2Q-5 -4 -12 -6Z"/></g>
+  <g transform="translate(-49 -6) scale(0.63)"><path class="wings" style="animation-delay:-1.1s" d="M-12 -6Q-4 -6 0 -1Q5 -7 12 -6Q4 -4 0 2Q-5 -4 -12 -6Z"/></g>
+  <g transform="translate(-54 -24) scale(0.58)"><path class="wings" style="animation-delay:-0.25s" d="M-12 -6Q-4 -6 0 -1Q5 -7 12 -6Q4 -4 0 2Q-5 -4 -12 -6Z"/></g>
+</g>
 <path fill="#b06591" d="M310 265L510 194 560 222 628 188 670 196 735 152 793 204 812 188 870 213 917 182 964 199 1160 121 1280 214V300H310Z"/>
 <path fill="#5d528e" d="M346 280L555 217 649 148 673 154 747 99 756 104 766 102 834 175 856 184 922 244 967 286Z"/>
 <path fill="#ffb58c" d="M595 200L649 148 673 154 747 99 709 158 718 155 658 206 683 170 654 184 663 164Z"/>
