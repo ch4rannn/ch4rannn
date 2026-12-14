@@ -1,66 +1,58 @@
-<img src="./assets/header-v2.svg" alt="Chiranjivi Sah. I build web apps, games and tools for real people." width="100%" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/horizon-still.svg" />
+  <img src="./assets/horizon.svg" alt="Chiranjivi Sah · Full-stack developer and NAVNA co-founder. Sunset over a Himalayan lake." width="100%" />
+</picture>
 
-Full stack developer and student. **Co-founder at [navna.online](https://navna.online)**, where we build websites for businesses.
-I build web apps, small full-stack products and tools for real people, mostly in **TypeScript, React, Next.js, Node.js, Python and PHP**.
+<p align="center">
+  <a href="https://chiranjivisah.com.np/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://navna.online/work"><b>NAVNA</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/chiranjivi-sah-9390b8326/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:chiranjivisah12345@gmail.com"><b>Email</b></a>
+</p>
 
-### Working on now
+Hi, I’m **Chiranjivi**. I’m a student and co-founder of [NAVNA](https://navna.online/). I like building both sides of an app, from the screen where a customer places an order to the dashboard where a shop owner gets it ready.
 
-🚀 **Co-founder at [navna.online](https://navna.online)**: we design and build websites for businesses, and help them with Google Business Profile, SEO, Meta Ads and social media. See the [work we've shipped](https://navna.online/work).
+## Selected projects
 
-### Projects
+<table>
+<tr>
+<td width="84" align="center"><img src="./assets/fruit.svg" width="62" alt="" /></td>
+<td><b><a href="https://github.com/ch4rannn/ali-fruits">Ali Fruits</a></b><br/>
+Fruit prices change daily. Customers approve the day’s price before the shop buys their order. Staff and riders each get their own view of what happens next.<br/>
+<sub>TypeScript · Cloudflare Workers · D1 · R2</sub></td>
+</tr>
+<tr>
+<td width="84" align="center"><img src="./assets/chat.svg" width="62" alt="" /></td>
+<td><b><a href="https://github.com/ch4rannn/Talkify">Talkify</a></b> &nbsp; · &nbsp; <a href="https://talkify.chiranjivisah.com.np/">Try it live ↗</a><br/>
+A chat app for web and Android. Share photos, exchange messages and see when someone’s typing.<br/>
+<sub>React · Node.js · Socket.IO · Flutter</sub></td>
+</tr>
+<tr>
+<td width="84" align="center"><img src="./assets/game.svg" width="62" alt="" /></td>
+<td><b><a href="https://github.com/ch4rannn/GameHub---All-in-One">GameHub</a></b><br/>
+Play chess, Hangman, Word Scramble or tic-tac-toe. All four games share one player profile and leaderboard.<br/>
+<sub>Python · Streamlit</sub></td>
+</tr>
+</table>
 
-Everything below, with live links, is on my portfolio: **[chiranjivisah.com.np/projects](https://chiranjivisah.com.np/projects/)**.
+## Client work at NAVNA
 
-#### Client work, built at navna.online
+We built a project gallery and consultation booking for [StructZone](https://navna.online/work/structzone) and a way for buyers to schedule site visits with [Parru Dutt Estate Developers](https://navna.online/work/parru-dutt-real-estate).
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [StructZone](https://www.structzone.com) | Website for a structural engineering and BIM services practice, with a project showcase and consultation booking | PHP, MySQL, JavaScript |
-| [Mamta Tapri Udyog](https://mamtatapriudyog.com.np) | Business website with a custom admin dashboard | PHP, MySQL, JavaScript |
-| [Parru Dutt Estate Developers](https://navna.online/work/parru-dutt-real-estate) | Real estate developer website with property services and site visit booking for Kharar, Punjab | Real estate website |
-| [New Upasana Traders](https://newupasanatraders.com.np) | E-commerce website with a customer portal, an admin panel and eSewa payments | PHP, MySQL, eSewa |
+For [Mamta Tapri Udyog](https://navna.online/work/mamta-tapri-udyog), we built a custom admin dashboard. For [New Upasana Traders](https://navna.online/work/new-upasana-traders), we connected the online store to eSewa so customers can pay at checkout.
 
-#### Demos and experiments
+<details>
+<summary><b>More projects and experiments</b></summary>
 
-Our own concepts, not client work.
+- [QuickPaste](https://quickpaste.pages.dev/) shares text through a link that expires automatically.
+- [Student Management System](https://github.com/ch4rannn/Student-Management-System) gives students, teachers and administrators separate views of grades and attendance.
+- [Codestorm](https://github.com/ch4rannn/PIH-2026_Codestorm) explores university management in TypeScript.
+- **Storefronts and marketplaces** · [ZOVIQ](https://github.com/ch4rannn/zoviq) · [US Household](https://navna.online/work/us-household) · [Thrief](https://navna.online/work/thrief)
+- **Website concepts** · [Dental Clinic](https://navna.online/work/dental-website) · [Mochi Kitchen](https://github.com/ch4rannn/mochi-kitchen-masculine-)
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [ZOVIQ](https://github.com/ch4rannn/zoviq) ([case study](https://navna.online/work/zoviq)) | Premium streetwear e-commerce concept | TypeScript |
-| [US Household](https://navna.online/work/us-household) | Nepal-focused household cleaning products e-commerce concept | E-commerce |
-| [Thrief](https://navna.online/work/thrief) | Marketplace concept exploring product listing and transaction flows | Marketplace |
-| [QuickPaste](https://quickpaste.pages.dev/) | Share text instantly with an auto-expiring temporary link | React, Cloudflare Pages, Tailwind CSS |
-| [Dental Clinic](https://navna.online/work/dental-website) | Healthcare website concept with patient booking and service presentation | Healthcare |
+[Explore my portfolio ↗](https://chiranjivisah.com.np/projects/)
 
-#### Personal projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Talkify](https://github.com/ch4rannn/Talkify) ([live](https://talkify.chiranjivisah.com.np/)) | Real-time chat with media sharing, typing indicators and a companion Android app | React, Vite, Socket.IO, Node.js, Flutter |
-| [GameHub: All-in-One](https://github.com/ch4rannn/GameHub---All-in-One) | Tic-Tac-Toe, Hangman, Word Scramble and Chess with an XP system, profiles and a global leaderboard | Python, Streamlit |
-| [Student Management System](https://github.com/ch4rannn/Student-Management-System) | Role-based (Admin, Teacher, Student) academic records with dashboards, grades and attendance | Python, Streamlit, SQLite, Pandas |
-| [Personal Portfolio](https://chiranjivisah.com.np) ([code](https://github.com/ch4rannn/portfolio-check-4)) | This portfolio: an eclipse-horizon background, glassmorphism and scroll animations | Next.js, Tailwind CSS, Framer Motion |
-
-#### More on GitHub
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [PIH-2026 Codestorm](https://github.com/ch4rannn/PIH-2026_Codestorm) | UIMS project | TypeScript |
-| [Ali Fruits](https://github.com/ch4rannn/ali-fruits) | Website for a fruit business | TypeScript |
-| [Mochi Kitchen](https://github.com/ch4rannn/mochi-kitchen-masculine-) | Food website | JavaScript |
-
-### Tech stack
-
-**Frontend**<br />
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&perline=8" alt="HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite" /><br />
-Also Framer Motion.
-
-**Backend and data**<br />
-<img src="https://skillicons.dev/icons?i=nodejs,php,py,mysql,sqlite,pandas&perline=6" alt="Node.js, PHP, Python, MySQL, SQLite, Pandas" /><br />
-Also Socket.IO and Streamlit.
-
-**Mobile, tools and core**<br />
-<img src="https://skillicons.dev/icons?i=flutter,git,github,cloudflare,cpp,c&perline=6" alt="Flutter, Git, GitHub, Cloudflare, C++, C" />
+</details>
 
 ### Contributions
 
@@ -68,12 +60,3 @@ Also Socket.IO and Streamlit.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ch4rannn/ch4rannn/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/ch4rannn/ch4rannn/output/snake-light.svg" alt="A snake eating my GitHub contribution graph" width="100%" />
 </picture>
-
-### Get in touch
-
-- Portfolio: [chiranjivisah.com.np](https://chiranjivisah.com.np)
-- Work with us: [navna.online](https://navna.online)
-- LinkedIn: [chiranjivi-sah](https://www.linkedin.com/in/chiranjivi-sah-9390b8326/)
-- Email: [chiranjivisah12345@gmail.com](mailto:chiranjivisah12345@gmail.com)
-
-Or open an issue or a pull request on any of my repos.
